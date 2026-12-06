@@ -8,6 +8,7 @@
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 ![Version](https://img.shields.io/badge/version-0.3-blue)
+![Pages](https://img.shields.io/badge/pages-33-lightgrey)
 
 ### 📄 [Download the white paper (PDF)](AI-ENABLEMENT_WhitePaper_v0.3.pdf)
 
@@ -39,6 +40,8 @@ The paper draws six lessons from that record, then turns them into a four-capabi
 | **References** | Public sources used in the paper |
 | **Appendix A** | Evidence and method |
 | **Appendix B** | Figure specifications |
+
+33 pages, 11 figures.
 
 ---
 
